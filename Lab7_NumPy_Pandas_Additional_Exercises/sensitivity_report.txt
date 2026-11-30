@@ -1,0 +1,16 @@
+STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS REPORT
+Student: Barquin (TUPM-26-1221)
+Random Seed: 261221
+Selected Features: Feature_085, Feature_050, Feature_546, Feature_275, Feature_479
+Bootstrap Repetitions: 210
+Largest Change in Mean Difference: 0.0883 (Feature_275)
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Reproducibility Verified: True
+
+Interpretation Summary:
+- Available-case analysis evaluates only observed sensor values per feature, whereas full-dataset median imputation
+  replaces missing readings with the overall median, pulling group means toward the global center when missingness is high.
+- Stratified bootstrap resampling preserves the empirical Pass/Fail class proportions across all repetitions.
+- Features whose confidence intervals cross zero or whose rankings shift across preprocessing strategies require caution
+  before serving as engineering decision indicators.
